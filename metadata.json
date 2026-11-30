@@ -1,0 +1,8 @@
+{
+  "name": "Happy Birthday Fatima",
+  "description": "A heartfelt birthday letter and romantic keepsake created for Meri Jaan Fatima.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
